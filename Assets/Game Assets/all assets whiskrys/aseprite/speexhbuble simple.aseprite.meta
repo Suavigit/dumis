@@ -139,7 +139,7 @@ ScriptedImporter:
       y: 4
       width: 480
       height: 256
-    spriteID: 2cf00671f53351c4cbabf32a16a47ba4
+    spriteID: 6b86c192e1d496f44b56c1f5451b6ff5
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -171,7 +171,7 @@ ScriptedImporter:
         y: 196
         width: 480
         height: 256
-      spriteId: 2cf00671f53351c4cbabf32a16a47ba4
+      spriteId: 6b86c192e1d496f44b56c1f5451b6ff5
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
