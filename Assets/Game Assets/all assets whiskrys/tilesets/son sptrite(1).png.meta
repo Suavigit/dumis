@@ -1,2 +1,767 @@
 fileFormatVersion: 2
 guid: dfdd47c30c773c649a9762cccbad3896
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3488633568112463951
+    second: son sptrite(1)_0
+  - first:
+      213: 4909907654197872659
+    second: son sptrite(1)_1
+  - first:
+      213: 4777399775955533342
+    second: son sptrite(1)_2
+  - first:
+      213: 4243615954164078164
+    second: son sptrite(1)_3
+  - first:
+      213: 7322300115803240635
+    second: son sptrite(1)_4
+  - first:
+      213: 6048335468873098838
+    second: son sptrite(1)_5
+  - first:
+      213: -5603469593641546988
+    second: son sptrite(1)_6
+  - first:
+      213: 4767631348505315464
+    second: son sptrite(1)_7
+  - first:
+      213: -7823499908133972346
+    second: son sptrite(1)_8
+  - first:
+      213: 7329745228641179854
+    second: son sptrite(1)_9
+  - first:
+      213: -6929683665974616177
+    second: son sptrite(1)_10
+  - first:
+      213: -3532964349921153819
+    second: son sptrite(1)_11
+  - first:
+      213: 2340675867368715850
+    second: son sptrite(1)_12
+  - first:
+      213: -4113880672249726187
+    second: son sptrite(1)_13
+  - first:
+      213: 4034836301691227112
+    second: son sptrite(1)_14
+  - first:
+      213: -8211940348946566938
+    second: son sptrite(1)_15
+  - first:
+      213: 555861405232575855
+    second: son sptrite(1)_16
+  - first:
+      213: -4050541106236376561
+    second: son sptrite(1)_17
+  - first:
+      213: -2993090034329717349
+    second: son sptrite(1)_18
+  - first:
+      213: -7644233810317515935
+    second: son sptrite(1)_19
+  - first:
+      213: 6458028301914564915
+    second: son sptrite(1)_20
+  - first:
+      213: -6226730546431146431
+    second: son sptrite(1)_21
+  - first:
+      213: -5257900302475635616
+    second: son sptrite(1)_22
+  - first:
+      213: 4152271350145047543
+    second: son sptrite(1)_23
+  - first:
+      213: 4969912660432414485
+    second: son sptrite(1)_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: son sptrite(1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40d8d22fbd1a6030800000000000000
+      internalID: 3488633568112463951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 34
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3188f686ffe732440800000000000000
+      internalID: 4909907654197872659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_2
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 485
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e3cd3d8cbbc4240800000000000000
+      internalID: 4777399775955533342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 492
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45651270a3a54ea30800000000000000
+      internalID: 4243615954164078164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_4
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 498
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8f04df8290e9560800000000000000
+      internalID: 7322300115803240635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_5
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 490
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656a390401100f350800000000000000
+      internalID: 6048335468873098838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_6
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 488
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b0b41d71a7c32b0800000000000000
+      internalID: -5603469593641546988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_7
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 496
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8880da393770a2240800000000000000
+      internalID: 4767631348505315464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_8
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 496
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6869f53c8485d6390800000000000000
+      internalID: -7823499908133972346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_9
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 485
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec89547637c78b560800000000000000
+      internalID: 7329745228641179854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_10
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 483
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f91cbbb61d4df90800000000000000
+      internalID: -6929683665974616177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_11
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 415
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eca4d664a368fec0800000000000000
+      internalID: -3532964349921153819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_12
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 463
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4677d8cc40cb7020800000000000000
+      internalID: 2340675867368715850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_13
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 463
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bb53a235f88e6c0800000000000000
+      internalID: -4113880672249726187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 372
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb08292d3e9ef730800000000000000
+      internalID: 4034836301691227112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 367
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0b758e2c3590e80800000000000000
+      internalID: -8211940348946566938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_16
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 383
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65bc33c001d6b700800000000000000
+      internalID: 555861405232575855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_17
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 303
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ab9a6135699c7c0800000000000000
+      internalID: -4050541106236376561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_18
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 287
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95f30bc8786676d0800000000000000
+      internalID: -2993090034329717349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 229
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1636ef3b9d93ae590800000000000000
+      internalID: -7644233810317515935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_20
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 227
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339690546868f9950800000000000000
+      internalID: 6458028301914564915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 140
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146c5e30f853699a0800000000000000
+      internalID: -6226730546431146431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 140
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064558e488f2807b0800000000000000
+      internalID: -5257900302475635616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_23
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 160
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb5d641bc4df9930800000000000000
+      internalID: 4152271350145047543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: son sptrite(1)_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 81
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5176ac1ab3da8f440800000000000000
+      internalID: 4969912660432414485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      son sptrite(1)_0: 3488633568112463951
+      son sptrite(1)_1: 4909907654197872659
+      son sptrite(1)_10: -6929683665974616177
+      son sptrite(1)_11: -3532964349921153819
+      son sptrite(1)_12: 2340675867368715850
+      son sptrite(1)_13: -4113880672249726187
+      son sptrite(1)_14: 4034836301691227112
+      son sptrite(1)_15: -8211940348946566938
+      son sptrite(1)_16: 555861405232575855
+      son sptrite(1)_17: -4050541106236376561
+      son sptrite(1)_18: -2993090034329717349
+      son sptrite(1)_19: -7644233810317515935
+      son sptrite(1)_2: 4777399775955533342
+      son sptrite(1)_20: 6458028301914564915
+      son sptrite(1)_21: -6226730546431146431
+      son sptrite(1)_22: -5257900302475635616
+      son sptrite(1)_23: 4152271350145047543
+      son sptrite(1)_24: 4969912660432414485
+      son sptrite(1)_3: 4243615954164078164
+      son sptrite(1)_4: 7322300115803240635
+      son sptrite(1)_5: 6048335468873098838
+      son sptrite(1)_6: -5603469593641546988
+      son sptrite(1)_7: 4767631348505315464
+      son sptrite(1)_8: -7823499908133972346
+      son sptrite(1)_9: 7329745228641179854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

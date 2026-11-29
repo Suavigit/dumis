@@ -1,2 +1,1183 @@
 fileFormatVersion: 2
 guid: 4cb13d6f635b4504bafa4e06d8caeb20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3390291930611889735
+    second: tileset FFF_0
+  - first:
+      213: -5714647113888981226
+    second: tileset FFF_1
+  - first:
+      213: -495639699537960711
+    second: tileset FFF_2
+  - first:
+      213: 1478502913894541397
+    second: tileset FFF_3
+  - first:
+      213: 388586887645408204
+    second: tileset FFF_4
+  - first:
+      213: 6025994911257958079
+    second: tileset FFF_5
+  - first:
+      213: 3170120287717293974
+    second: tileset FFF_6
+  - first:
+      213: 9068710551168476158
+    second: tileset FFF_7
+  - first:
+      213: 1498346882802693693
+    second: tileset FFF_8
+  - first:
+      213: 5863462366131898673
+    second: tileset FFF_9
+  - first:
+      213: -150736693715874584
+    second: tileset FFF_10
+  - first:
+      213: 775648755838200100
+    second: tileset FFF_11
+  - first:
+      213: -1674587847675547096
+    second: tileset FFF_12
+  - first:
+      213: 6263865962465981876
+    second: tileset FFF_13
+  - first:
+      213: -387230324140278797
+    second: tileset FFF_14
+  - first:
+      213: -6740282564489479087
+    second: tileset FFF_15
+  - first:
+      213: -4304319000878566893
+    second: tileset FFF_16
+  - first:
+      213: 3114188820694242802
+    second: tileset FFF_17
+  - first:
+      213: 4761967428801995813
+    second: tileset FFF_18
+  - first:
+      213: -4011737705921474679
+    second: tileset FFF_19
+  - first:
+      213: -8045335285616514229
+    second: tileset FFF_20
+  - first:
+      213: 1116445886647970056
+    second: tileset FFF_21
+  - first:
+      213: -2800927719537481824
+    second: tileset FFF_22
+  - first:
+      213: -1185676519561472049
+    second: tileset FFF_23
+  - first:
+      213: 8001191601289829753
+    second: tileset FFF_24
+  - first:
+      213: 9100126897259301246
+    second: tileset FFF_25
+  - first:
+      213: -2022324770236361450
+    second: tileset FFF_26
+  - first:
+      213: 8995960706740162641
+    second: tileset FFF_27
+  - first:
+      213: -7634306312717945949
+    second: tileset FFF_28
+  - first:
+      213: 7709428607978243302
+    second: tileset FFF_29
+  - first:
+      213: -7482459935047428969
+    second: tileset FFF_30
+  - first:
+      213: -2458388702297991576
+    second: tileset FFF_31
+  - first:
+      213: 2808429183880295061
+    second: tileset FFF_32
+  - first:
+      213: 795530470999548615
+    second: tileset FFF_33
+  - first:
+      213: 8278584666399438209
+    second: tileset FFF_34
+  - first:
+      213: 6262286507889404157
+    second: tileset FFF_35
+  - first:
+      213: 7874664254513990241
+    second: tileset FFF_36
+  - first:
+      213: -1558009006501845887
+    second: tileset FFF_37
+  - first:
+      213: -7546627525112061922
+    second: tileset FFF_38
+  - first:
+      213: 8854035901773860765
+    second: tileset FFF_39
+  - first:
+      213: 5698025076470140059
+    second: tileset FFF_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tileset FFF_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 903
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9410f937343f0d0800000000000000
+      internalID: -3390291930611889735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 935
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f9fe73abe71b0b0800000000000000
+      internalID: -5714647113888981226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 935
+        width: 130
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0657cb1522f19f0800000000000000
+      internalID: -495639699537960711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_3
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 935
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55860161192b48410800000000000000
+      internalID: 1478502913894541397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 935
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbaa7a27b9846500800000000000000
+      internalID: 388586887645408204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 743
+        width: 33
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb697d7d172a0a350800000000000000
+      internalID: 6025994911257958079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_6
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 743
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ff5ac0b978efb20800000000000000
+      internalID: 3170120287717293974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_7
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 743
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3eb3db2388add70800000000000000
+      internalID: 9068710551168476158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_8
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 743
+        width: 138
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36b4c32d823bc410800000000000000
+      internalID: 1498346882802693693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_9
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 743
+        width: 138
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139c92fb4f33f5150800000000000000
+      internalID: 5863462366131898673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 722
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecc27496c978edf0800000000000000
+      internalID: -150736693715874584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 725
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429a5321f68a3ca00800000000000000
+      internalID: 775648755838200100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_12
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 732
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822fc12993ba2c8e0800000000000000
+      internalID: -1674587847675547096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 722
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5f17dc7e8bde650800000000000000
+      internalID: 6263865962465981876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_14
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 724
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbfb53621840aaf0800000000000000
+      internalID: -387230324140278797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 723
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15c78d918b4b572a0800000000000000
+      internalID: -6740282564489479087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 725
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3123ba88cacf344c0800000000000000
+      internalID: -4304319000878566893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_17
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 718
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f519f49b32d73b20800000000000000
+      internalID: 3114188820694242802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_18
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 719
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52429b18528e51240800000000000000
+      internalID: 4761967428801995813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 667
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8282cfc17358c0800000000000000
+      internalID: -4011737705921474679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_20
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 665
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b69e90f2a395090800000000000000
+      internalID: -8045335285616514229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_21
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 663
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80929946e996e7f00800000000000000
+      internalID: 1116445886647970056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_22
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 663
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a76c6b341b1129d0800000000000000
+      internalID: -2800927719537481824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_23
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 591
+        width: 102
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc75409cc71ab8fe0800000000000000
+      internalID: -1185676519561472049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_24
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 590
+        width: 102
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d18b68e51f90f60800000000000000
+      internalID: 8001191601289829753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 633
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e794e12d2352a4e70800000000000000
+      internalID: 9100126897259301246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 631
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615969116524fe3e0800000000000000
+      internalID: -2022324770236361450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_27
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 583
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1509e92a99218dc70800000000000000
+      internalID: 8995960706740162641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 586
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3bceb5bde7d0690800000000000000
+      internalID: -7634306312717945949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 586
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e407cff8746dfa60800000000000000
+      internalID: 7709428607978243302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_30
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 561
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794d7653556f82890800000000000000
+      internalID: -7482459935047428969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 558
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d1b7108c02edd0800000000000000
+      internalID: -2458388702297991576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_32
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 560
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592760a867b89f620800000000000000
+      internalID: 2808429183880295061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_33
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 567
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c26deb9fba4a0b00800000000000000
+      internalID: 795530470999548615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_34
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 530
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185fbbb64e073e270800000000000000
+      internalID: 8278584666399438209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_35
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 524
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df82870666c18e650800000000000000
+      internalID: 6262286507889404157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_36
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 537
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ac5cfea6d684d60800000000000000
+      internalID: 7874664254513990241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_37
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 531
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18429923017d06ae0800000000000000
+      internalID: -1558009006501845887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_38
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 370
+        width: 82
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a289ef3ef44790800000000000000
+      internalID: -7546627525112061922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_39
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 370
+        width: 82
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f49c1fdbadfda70800000000000000
+      internalID: 8854035901773860765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset FFF_40
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 236
+        width: 62
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c454c1e93731f40800000000000000
+      internalID: 5698025076470140059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tileset FFF_0: -3390291930611889735
+      tileset FFF_1: -5714647113888981226
+      tileset FFF_10: -150736693715874584
+      tileset FFF_11: 775648755838200100
+      tileset FFF_12: -1674587847675547096
+      tileset FFF_13: 6263865962465981876
+      tileset FFF_14: -387230324140278797
+      tileset FFF_15: -6740282564489479087
+      tileset FFF_16: -4304319000878566893
+      tileset FFF_17: 3114188820694242802
+      tileset FFF_18: 4761967428801995813
+      tileset FFF_19: -4011737705921474679
+      tileset FFF_2: -495639699537960711
+      tileset FFF_20: -8045335285616514229
+      tileset FFF_21: 1116445886647970056
+      tileset FFF_22: -2800927719537481824
+      tileset FFF_23: -1185676519561472049
+      tileset FFF_24: 8001191601289829753
+      tileset FFF_25: 9100126897259301246
+      tileset FFF_26: -2022324770236361450
+      tileset FFF_27: 8995960706740162641
+      tileset FFF_28: -7634306312717945949
+      tileset FFF_29: 7709428607978243302
+      tileset FFF_3: 1478502913894541397
+      tileset FFF_30: -7482459935047428969
+      tileset FFF_31: -2458388702297991576
+      tileset FFF_32: 2808429183880295061
+      tileset FFF_33: 795530470999548615
+      tileset FFF_34: 8278584666399438209
+      tileset FFF_35: 6262286507889404157
+      tileset FFF_36: 7874664254513990241
+      tileset FFF_37: -1558009006501845887
+      tileset FFF_38: -7546627525112061922
+      tileset FFF_39: 8854035901773860765
+      tileset FFF_4: 388586887645408204
+      tileset FFF_40: 5698025076470140059
+      tileset FFF_5: 6025994911257958079
+      tileset FFF_6: 3170120287717293974
+      tileset FFF_7: 9068710551168476158
+      tileset FFF_8: 1498346882802693693
+      tileset FFF_9: 5863462366131898673
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

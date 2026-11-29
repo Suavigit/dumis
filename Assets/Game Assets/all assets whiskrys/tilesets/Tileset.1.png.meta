@@ -1,2 +1,2119 @@
 fileFormatVersion: 2
 guid: 662a129dc8e790c419a19261a582692d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3867443516035168053
+    second: Tileset.1_0
+  - first:
+      213: -4030249230767658133
+    second: Tileset.1_1
+  - first:
+      213: -4117876395290132714
+    second: Tileset.1_2
+  - first:
+      213: 5155034287545882084
+    second: Tileset.1_3
+  - first:
+      213: 9191179724651653654
+    second: Tileset.1_4
+  - first:
+      213: -4097472785131239061
+    second: Tileset.1_5
+  - first:
+      213: 1347820149612663259
+    second: Tileset.1_6
+  - first:
+      213: 1656663515637648218
+    second: Tileset.1_7
+  - first:
+      213: -2388930513552590442
+    second: Tileset.1_8
+  - first:
+      213: -6457344251239920384
+    second: Tileset.1_9
+  - first:
+      213: -7696548458888225338
+    second: Tileset.1_10
+  - first:
+      213: 8811437185264286436
+    second: Tileset.1_11
+  - first:
+      213: -3968667718808482605
+    second: Tileset.1_12
+  - first:
+      213: 5787245743819803164
+    second: Tileset.1_13
+  - first:
+      213: 4258911184669794783
+    second: Tileset.1_14
+  - first:
+      213: -443389510244699199
+    second: Tileset.1_15
+  - first:
+      213: -2426396971209053720
+    second: Tileset.1_16
+  - first:
+      213: -7286109718170052821
+    second: Tileset.1_17
+  - first:
+      213: 212668010795820788
+    second: Tileset.1_18
+  - first:
+      213: -7390812456931489979
+    second: Tileset.1_19
+  - first:
+      213: 7212364245642852845
+    second: Tileset.1_20
+  - first:
+      213: -2067160895205519589
+    second: Tileset.1_21
+  - first:
+      213: -5322801109268288369
+    second: Tileset.1_22
+  - first:
+      213: -4930515497401564096
+    second: Tileset.1_23
+  - first:
+      213: -3193347677392184490
+    second: Tileset.1_24
+  - first:
+      213: 3998970034551401594
+    second: Tileset.1_25
+  - first:
+      213: 6074136032552214739
+    second: Tileset.1_26
+  - first:
+      213: -7572332847789007806
+    second: Tileset.1_27
+  - first:
+      213: -7103942911099608906
+    second: Tileset.1_28
+  - first:
+      213: -4400602312350981559
+    second: Tileset.1_29
+  - first:
+      213: 4625902803291538269
+    second: Tileset.1_30
+  - first:
+      213: 4720541906643603817
+    second: Tileset.1_31
+  - first:
+      213: -6060117562051901327
+    second: Tileset.1_32
+  - first:
+      213: -6451133246462070817
+    second: Tileset.1_33
+  - first:
+      213: 1774004926883857891
+    second: Tileset.1_34
+  - first:
+      213: -7450428651753409571
+    second: Tileset.1_35
+  - first:
+      213: -7992014984068529247
+    second: Tileset.1_36
+  - first:
+      213: 5291888364159367919
+    second: Tileset.1_37
+  - first:
+      213: 8218409267982374737
+    second: Tileset.1_38
+  - first:
+      213: -521147251215488195
+    second: Tileset.1_39
+  - first:
+      213: 2820188879024065594
+    second: Tileset.1_40
+  - first:
+      213: 4430136099426080449
+    second: Tileset.1_41
+  - first:
+      213: -6939469685337606317
+    second: Tileset.1_42
+  - first:
+      213: -8939731604634394013
+    second: Tileset.1_43
+  - first:
+      213: -2569031166979863573
+    second: Tileset.1_44
+  - first:
+      213: -6903306004488502605
+    second: Tileset.1_45
+  - first:
+      213: 7416333080707623052
+    second: Tileset.1_46
+  - first:
+      213: 7391345526416047904
+    second: Tileset.1_47
+  - first:
+      213: 4967835586752263925
+    second: Tileset.1_48
+  - first:
+      213: 7582103996925049906
+    second: Tileset.1_49
+  - first:
+      213: -5565602339532963573
+    second: Tileset.1_50
+  - first:
+      213: -6710847963908826028
+    second: Tileset.1_51
+  - first:
+      213: 6972627720281072032
+    second: Tileset.1_52
+  - first:
+      213: 4174646140976756467
+    second: Tileset.1_53
+  - first:
+      213: -2121300021073673855
+    second: Tileset.1_54
+  - first:
+      213: 6111949352692533262
+    second: Tileset.1_55
+  - first:
+      213: 6520815021886342136
+    second: Tileset.1_56
+  - first:
+      213: 1662196193730255879
+    second: Tileset.1_57
+  - first:
+      213: 456583656433836467
+    second: Tileset.1_58
+  - first:
+      213: 7253195478703833122
+    second: Tileset.1_59
+  - first:
+      213: -1532091607378682609
+    second: Tileset.1_60
+  - first:
+      213: -3602055082685674181
+    second: Tileset.1_61
+  - first:
+      213: -8839279086767069766
+    second: Tileset.1_62
+  - first:
+      213: -7905074777512535061
+    second: Tileset.1_63
+  - first:
+      213: 1604635160326937196
+    second: Tileset.1_64
+  - first:
+      213: -9198509941880564948
+    second: Tileset.1_65
+  - first:
+      213: 1975009876102256306
+    second: Tileset.1_66
+  - first:
+      213: -8448873567241175672
+    second: Tileset.1_67
+  - first:
+      213: 2516798343554909689
+    second: Tileset.1_68
+  - first:
+      213: -4278591620242860920
+    second: Tileset.1_69
+  - first:
+      213: -5807338210760808398
+    second: Tileset.1_70
+  - first:
+      213: 7903613651163548086
+    second: Tileset.1_71
+  - first:
+      213: -7453425125985818063
+    second: Tileset.1_72
+  - first:
+      213: 3194738939065739218
+    second: Tileset.1_73
+  - first:
+      213: -122885059795996313
+    second: Tileset.1_74
+  - first:
+      213: -5416312113691791628
+    second: Tileset.1_75
+  - first:
+      213: 3513266751754230122
+    second: Tileset.1_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset.1_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537f922236beba530800000000000000
+      internalID: 3867443516035168053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b6dc38dada118c0800000000000000
+      internalID: -4030249230767658133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_2
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ff3c56c3d5ad6c0800000000000000
+      internalID: -4117876395290132714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_3
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 455
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5912a3f5c5a8740800000000000000
+      internalID: 5155034287545882084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_4
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 461
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a62aa3341ad8f70800000000000000
+      internalID: 9191179724651653654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 461
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b690c65163ad227c0800000000000000
+      internalID: -4097472785131239061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_6
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 467
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1d6c6f84b64b210800000000000000
+      internalID: 1347820149612663259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 473
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b8ee9a0b6adf610800000000000000
+      internalID: 1656663515637648218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_8
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 461
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6993b92ea50d8ded0800000000000000
+      internalID: -2388930513552590442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_9
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 461
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d0f60bd97e266a0800000000000000
+      internalID: -6457344251239920384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_10
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 401
+        width: 34
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd136764fd503590800000000000000
+      internalID: -7696548458888225338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_11
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 435
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea785c5f63884a70800000000000000
+      internalID: 8811437185264286436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_12
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 435
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc4cd49cb57ce8c0800000000000000
+      internalID: -3968667718808482605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_13
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 455
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a4544875d605050800000000000000
+      internalID: 5787245743819803164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_14
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 447
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd16e246821ba1b30800000000000000
+      internalID: 4258911184669794783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_15
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 453
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3fab0f693c8d9f0800000000000000
+      internalID: -443389510244699199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_16
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 425
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9200f6fc4b35ed0800000000000000
+      internalID: -2426396971209053720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_17
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 425
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27d3f590d982ea90800000000000000
+      internalID: -7286109718170052821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_18
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6e296dd6c83f200800000000000000
+      internalID: 212668010795820788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_19
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54701178a3f8e6990800000000000000
+      internalID: -7390812456931489979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_20
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 405
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de935449117771460800000000000000
+      internalID: 7212364245642852845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_21
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 405
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f42bb3e18ff43e0800000000000000
+      internalID: -2067160895205519589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_22
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 409
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c2200b79c9126b0800000000000000
+      internalID: -5322801109268288369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_23
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 407
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04442d1374a439bb0800000000000000
+      internalID: -4930515497401564096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_24
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 405
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b58bcd433fea3d0800000000000000
+      internalID: -3193347677392184490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_25
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 345
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c2ed81f023f7730800000000000000
+      internalID: 3998970034551401594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_26
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 343
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0eca91a8aab4450800000000000000
+      internalID: 6074136032552214739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_27
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 357
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c9386156ba9e690800000000000000
+      internalID: -7572332847789007806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_28
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 277
+        width: 82
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0e0478f89b96d90800000000000000
+      internalID: -7103942911099608906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_29
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 357
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942ae86238bede2c0800000000000000
+      internalID: -4400602312350981559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_30
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 361
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d530dab2712823040800000000000000
+      internalID: 4625902803291538269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 361
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96156d48adbb28140800000000000000
+      internalID: 4720541906643603817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_32
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 359
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1784ac86f2326eba0800000000000000
+      internalID: -6060117562051901327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_33
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 303
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf6aeded78f876a0800000000000000
+      internalID: -6451133246462070817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_34
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 289
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e584b8f4188e9810800000000000000
+      internalID: 1774004926883857891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_35
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 309
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd378d38d92ca9890800000000000000
+      internalID: -7450428651753409571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_36
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 275
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a30ffa27b8a61190800000000000000
+      internalID: -7992014984068529247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_37
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 309
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feafdb8fd60907940800000000000000
+      internalID: 5291888364159367919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_38
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 275
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1571edcafa7ad0270800000000000000
+      internalID: 8218409267982374737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_39
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 205
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b21af065384c8f0800000000000000
+      internalID: -521147251215488195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_40
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 263
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c8cbde7d2532720800000000000000
+      internalID: 2820188879024065594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_41
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 255
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c61de08f410b7d30800000000000000
+      internalID: 4430136099426080449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_42
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 151
+        width: 138
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3573cdb861d02bf90800000000000000
+      internalID: -6939469685337606317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_43
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 129
+        width: 81
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3622f666871bfe380800000000000000
+      internalID: -8939731604634394013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_44
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 205
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb0243d3c7f85cd0800000000000000
+      internalID: -2569031166979863573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_45
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 245
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b244a2a3c78230a0800000000000000
+      internalID: -6903306004488502605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_46
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 239
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c886e8bb4ab1ce660800000000000000
+      internalID: 7416333080707623052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_47
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 151
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f73326895539660800000000000000
+      internalID: 7391345526416047904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_48
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 149
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6b9ea352c41f440800000000000000
+      internalID: 4967835586752263925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_49
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 163
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c79cad96b093960800000000000000
+      internalID: 7582103996925049906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_50
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 45
+        width: 6
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b010e07f82203c2b0800000000000000
+      internalID: -5565602339532963573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 81
+        width: 38
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c9f8915574ed2a0800000000000000
+      internalID: -6710847963908826028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_52
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 79
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1256218ffb3c060800000000000000
+      internalID: 6972627720281072032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_53
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 81
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6ffd70c825fe930800000000000000
+      internalID: 4174646140976756467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_54
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 79
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18100e5bed0af82e0800000000000000
+      internalID: -2121300021073673855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_55
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 79
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08ca64cd8102d450800000000000000
+      internalID: 6111949352692533262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_56
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 81
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f30191b6b69e7a50800000000000000
+      internalID: 6520815021886342136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_57
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 65
+        width: 34
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c5c4aa1ae411710800000000000000
+      internalID: 1662196193730255879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_58
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 63
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1ecfb9a6c165600800000000000000
+      internalID: 456583656433836467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_59
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 65
+        width: 34
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2208c9adbd688a460800000000000000
+      internalID: 7253195478703833122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_60
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 63
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d16daeccaecbae0800000000000000
+      internalID: -1532091607378682609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_61
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 63
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d412f9cfde20ec0800000000000000
+      internalID: -3602055082685674181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_62
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 65
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5a5bac082945580800000000000000
+      internalID: -8839279086767069766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_63
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 23
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb177b6f588b4290800000000000000
+      internalID: -7905074777512535061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_64
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 21
+        width: 26
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a93653d2fc44610800000000000000
+      internalID: 1604635160326937196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_65
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 23
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c235f4391f3585080800000000000000
+      internalID: -9198509941880564948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_66
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b696fca405a86b10800000000000000
+      internalID: 1975009876102256306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_67
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 19
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88df66031429fba80800000000000000
+      internalID: -8448873567241175672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_68
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 17
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c1e642c67de220800000000000000
+      internalID: 2516798343554909689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_69
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 17
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884167027936f94c0800000000000000
+      internalID: -4278591620242860920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_70
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 7
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238ac097aa0386fa0800000000000000
+      internalID: -5807338210760808398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_71
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 5
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b908879db64fad60800000000000000
+      internalID: 7903613651163548086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_72
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 7
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ae4ad765d109890800000000000000
+      internalID: -7453425125985818063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_73
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 3
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d72f1d732ef55c20800000000000000
+      internalID: 3194738939065739218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_74
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1
+        width: 34
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76138ae60bc6b4ef0800000000000000
+      internalID: -122885059795996313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_75
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe61c654d465d4b0800000000000000
+      internalID: -5416312113691791628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset.1_76
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6950832f71a1c030800000000000000
+      internalID: 3513266751754230122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset.1_0: 3867443516035168053
+      Tileset.1_1: -4030249230767658133
+      Tileset.1_10: -7696548458888225338
+      Tileset.1_11: 8811437185264286436
+      Tileset.1_12: -3968667718808482605
+      Tileset.1_13: 5787245743819803164
+      Tileset.1_14: 4258911184669794783
+      Tileset.1_15: -443389510244699199
+      Tileset.1_16: -2426396971209053720
+      Tileset.1_17: -7286109718170052821
+      Tileset.1_18: 212668010795820788
+      Tileset.1_19: -7390812456931489979
+      Tileset.1_2: -4117876395290132714
+      Tileset.1_20: 7212364245642852845
+      Tileset.1_21: -2067160895205519589
+      Tileset.1_22: -5322801109268288369
+      Tileset.1_23: -4930515497401564096
+      Tileset.1_24: -3193347677392184490
+      Tileset.1_25: 3998970034551401594
+      Tileset.1_26: 6074136032552214739
+      Tileset.1_27: -7572332847789007806
+      Tileset.1_28: -7103942911099608906
+      Tileset.1_29: -4400602312350981559
+      Tileset.1_3: 5155034287545882084
+      Tileset.1_30: 4625902803291538269
+      Tileset.1_31: 4720541906643603817
+      Tileset.1_32: -6060117562051901327
+      Tileset.1_33: -6451133246462070817
+      Tileset.1_34: 1774004926883857891
+      Tileset.1_35: -7450428651753409571
+      Tileset.1_36: -7992014984068529247
+      Tileset.1_37: 5291888364159367919
+      Tileset.1_38: 8218409267982374737
+      Tileset.1_39: -521147251215488195
+      Tileset.1_4: 9191179724651653654
+      Tileset.1_40: 2820188879024065594
+      Tileset.1_41: 4430136099426080449
+      Tileset.1_42: -6939469685337606317
+      Tileset.1_43: -8939731604634394013
+      Tileset.1_44: -2569031166979863573
+      Tileset.1_45: -6903306004488502605
+      Tileset.1_46: 7416333080707623052
+      Tileset.1_47: 7391345526416047904
+      Tileset.1_48: 4967835586752263925
+      Tileset.1_49: 7582103996925049906
+      Tileset.1_5: -4097472785131239061
+      Tileset.1_50: -5565602339532963573
+      Tileset.1_51: -6710847963908826028
+      Tileset.1_52: 6972627720281072032
+      Tileset.1_53: 4174646140976756467
+      Tileset.1_54: -2121300021073673855
+      Tileset.1_55: 6111949352692533262
+      Tileset.1_56: 6520815021886342136
+      Tileset.1_57: 1662196193730255879
+      Tileset.1_58: 456583656433836467
+      Tileset.1_59: 7253195478703833122
+      Tileset.1_6: 1347820149612663259
+      Tileset.1_60: -1532091607378682609
+      Tileset.1_61: -3602055082685674181
+      Tileset.1_62: -8839279086767069766
+      Tileset.1_63: -7905074777512535061
+      Tileset.1_64: 1604635160326937196
+      Tileset.1_65: -9198509941880564948
+      Tileset.1_66: 1975009876102256306
+      Tileset.1_67: -8448873567241175672
+      Tileset.1_68: 2516798343554909689
+      Tileset.1_69: -4278591620242860920
+      Tileset.1_7: 1656663515637648218
+      Tileset.1_70: -5807338210760808398
+      Tileset.1_71: 7903613651163548086
+      Tileset.1_72: -7453425125985818063
+      Tileset.1_73: 3194738939065739218
+      Tileset.1_74: -122885059795996313
+      Tileset.1_75: -5416312113691791628
+      Tileset.1_76: 3513266751754230122
+      Tileset.1_8: -2388930513552590442
+      Tileset.1_9: -6457344251239920384
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

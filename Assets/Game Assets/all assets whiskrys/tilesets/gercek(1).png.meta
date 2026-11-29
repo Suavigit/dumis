@@ -1,2 +1,1443 @@
 fileFormatVersion: 2
 guid: 3045a93cbdaec1143b1a5ff07f00e44c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5883704461248551004
+    second: gercek(1)_0
+  - first:
+      213: -8458829603948612817
+    second: gercek(1)_1
+  - first:
+      213: 2279682798888677266
+    second: gercek(1)_2
+  - first:
+      213: 4749084108966888938
+    second: gercek(1)_3
+  - first:
+      213: 526717566333461095
+    second: gercek(1)_4
+  - first:
+      213: 6496315251589983625
+    second: gercek(1)_5
+  - first:
+      213: 5643013483654671924
+    second: gercek(1)_6
+  - first:
+      213: 7339031548488277477
+    second: gercek(1)_7
+  - first:
+      213: -1841290036215464938
+    second: gercek(1)_8
+  - first:
+      213: -922433908005471531
+    second: gercek(1)_9
+  - first:
+      213: -6473311950822907873
+    second: gercek(1)_10
+  - first:
+      213: 6074940668191391482
+    second: gercek(1)_11
+  - first:
+      213: 1335237403300182880
+    second: gercek(1)_12
+  - first:
+      213: -4295939806476327215
+    second: gercek(1)_13
+  - first:
+      213: 2526219652080202990
+    second: gercek(1)_14
+  - first:
+      213: 3593252660616217302
+    second: gercek(1)_15
+  - first:
+      213: 3645993977929868919
+    second: gercek(1)_16
+  - first:
+      213: -6468810526987586513
+    second: gercek(1)_17
+  - first:
+      213: -4445073909833848120
+    second: gercek(1)_18
+  - first:
+      213: 218125549392537554
+    second: gercek(1)_19
+  - first:
+      213: -5478542726383922250
+    second: gercek(1)_20
+  - first:
+      213: 426882185772760430
+    second: gercek(1)_21
+  - first:
+      213: 7879338169826344474
+    second: gercek(1)_22
+  - first:
+      213: -4308884375148362776
+    second: gercek(1)_23
+  - first:
+      213: 5588274488471527187
+    second: gercek(1)_24
+  - first:
+      213: -5093119979903156461
+    second: gercek(1)_25
+  - first:
+      213: 3828360620109795711
+    second: gercek(1)_26
+  - first:
+      213: -3921174395305180584
+    second: gercek(1)_27
+  - first:
+      213: 2124584502705759246
+    second: gercek(1)_28
+  - first:
+      213: 1627242870634143777
+    second: gercek(1)_29
+  - first:
+      213: 2950685563426188499
+    second: gercek(1)_30
+  - first:
+      213: -1827628788602169345
+    second: gercek(1)_31
+  - first:
+      213: 2982286244503478759
+    second: gercek(1)_32
+  - first:
+      213: 5496323794888579446
+    second: gercek(1)_33
+  - first:
+      213: 6936802716319378136
+    second: gercek(1)_34
+  - first:
+      213: 2400474680865584850
+    second: gercek(1)_35
+  - first:
+      213: 4936746282805064424
+    second: gercek(1)_36
+  - first:
+      213: 2949840280187359008
+    second: gercek(1)_37
+  - first:
+      213: 3468657517664336261
+    second: gercek(1)_38
+  - first:
+      213: -3801804112505735921
+    second: gercek(1)_39
+  - first:
+      213: 4851132959177074902
+    second: gercek(1)_40
+  - first:
+      213: -3973842746047939938
+    second: gercek(1)_41
+  - first:
+      213: -3177422021634303786
+    second: gercek(1)_42
+  - first:
+      213: 1939497790840277519
+    second: gercek(1)_43
+  - first:
+      213: -1209294709087985568
+    second: gercek(1)_44
+  - first:
+      213: 224495071396553542
+    second: gercek(1)_45
+  - first:
+      213: 7450929321677440729
+    second: gercek(1)_46
+  - first:
+      213: -7652229829953840455
+    second: gercek(1)_47
+  - first:
+      213: 8651187771177343693
+    second: gercek(1)_48
+  - first:
+      213: 9154857253931113980
+    second: gercek(1)_49
+  - first:
+      213: 1820252038337410701
+    second: gercek(1)_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gercek(1)_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a726e737f1e85ea0800000000000000
+      internalID: -5883704461248551004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23b511ca433c9a80800000000000000
+      internalID: -8458829603948612817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_2
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 469
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fe3546d6f03af10800000000000000
+      internalID: 2279682798888677266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_3
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 455
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae58c6bd5d228e140800000000000000
+      internalID: 4749084108966888938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_4
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 461
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762a34ef5d64f4700800000000000000
+      internalID: 526717566333461095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_5
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 461
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d29f76d4c872a50800000000000000
+      internalID: 6496315251589983625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_6
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 480
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ee9fb8dd2005e40800000000000000
+      internalID: 5643013483654671924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_7
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 480
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed570b3f4a79d560800000000000000
+      internalID: 7339031548488277477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_8
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 467
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c39e6b77c6276e0800000000000000
+      internalID: -1841290036215464938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_9
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 464
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dafe887f3bd233f0800000000000000
+      internalID: -922433908005471531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_10
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 464
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10e8eae31d2a26a0800000000000000
+      internalID: -6473311950822907873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 435
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe3f1fe9568e4450800000000000000
+      internalID: 6074940668191391482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_12
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 435
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bb58a0857b78210800000000000000
+      internalID: 1335237403300182880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_13
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 435
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6a482c181c164c0800000000000000
+      internalID: -4295939806476327215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_14
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 467
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4f9da936fee0320800000000000000
+      internalID: 2526219652080202990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_15
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 465
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2c148c14ccdd130800000000000000
+      internalID: 3593252660616217302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_16
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 427
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77629b3a43c299230800000000000000
+      internalID: 3645993977929868919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 451
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24f893591b2a36a0800000000000000
+      internalID: -6468810526987586513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_18
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 449
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca2ffb74dcef42c0800000000000000
+      internalID: -4445073909833848120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_19
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 447
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7aaff0800f60300800000000000000
+      internalID: 218125549392537554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_20
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 447
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3161bba6e48f3b0800000000000000
+      internalID: -5478542726383922250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_21
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d7de316179ce500800000000000000
+      internalID: 426882185772760430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_22
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1efca5a158095d60800000000000000
+      internalID: 7879338169826344474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_23
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e30d018d74c334c0800000000000000
+      internalID: -4308884375148362776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_24
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 401
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f19b01a0a8d8d40800000000000000
+      internalID: 5588274488471527187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_25
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 393
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f7d6fdc5a9159b0800000000000000
+      internalID: -5093119979903156461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_26
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 393
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f711db153b1112530800000000000000
+      internalID: 3828360620109795711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_27
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 397
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8524a79a9a03599c0800000000000000
+      internalID: -3921174395305180584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_28
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 395
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04a313495a0c7d10800000000000000
+      internalID: 2124584502705759246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_29
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 399
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1206f63f4c0259610800000000000000
+      internalID: 1627242870634143777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 357
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc24e3f2e0f2f820800000000000000
+      internalID: 2950685563426188499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_31
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7171acc45f2a6e0800000000000000
+      internalID: -1827628788602169345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_32
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1e92ed985336920800000000000000
+      internalID: 2982286244503478759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_33
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6795cd4ee5dd64c40800000000000000
+      internalID: 5496323794888579446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_34
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da6e275159744060800000000000000
+      internalID: 6936802716319378136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_35
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6ff450103305120800000000000000
+      internalID: 2400474680865584850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_36
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e273d49698d28440800000000000000
+      internalID: 4936746282805064424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_37
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fc4bc1b10ffe820800000000000000
+      internalID: 2949840280187359008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_38
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589fed372a5232030800000000000000
+      internalID: 3468657517664336261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_39
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 303
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05f9707d474d3bc0800000000000000
+      internalID: -3801804112505735921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_40
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 289
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d860f559bfa25340800000000000000
+      internalID: 4851132959177074902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_41
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 311
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9abc88a3131ad8c0800000000000000
+      internalID: -3973842746047939938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_42
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 311
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8dbfa818787e3d0800000000000000
+      internalID: -3177422021634303786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_43
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 311
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a80b107fa7aea10800000000000000
+      internalID: 1939497790840277519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 311
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0602d048ed8b73fe0800000000000000
+      internalID: -1209294709087985568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_45
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 263
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643ea68f3119d1300800000000000000
+      internalID: 224495071396553542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_46
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 263
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d64029cdb4076760800000000000000
+      internalID: 7450929321677440729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_47
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 263
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba14fd4381ddc590800000000000000
+      internalID: -7652229829953840455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_48
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 263
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca9a3221713f0870800000000000000
+      internalID: 8651187771177343693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_49
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 79
+        width: 82
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdd8fdfa269c0f70800000000000000
+      internalID: 9154857253931113980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gercek(1)_50
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 32
+        width: 161
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8638c2b595d24910800000000000000
+      internalID: 1820252038337410701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gercek(1)_0: -5883704461248551004
+      gercek(1)_1: -8458829603948612817
+      gercek(1)_10: -6473311950822907873
+      gercek(1)_11: 6074940668191391482
+      gercek(1)_12: 1335237403300182880
+      gercek(1)_13: -4295939806476327215
+      gercek(1)_14: 2526219652080202990
+      gercek(1)_15: 3593252660616217302
+      gercek(1)_16: 3645993977929868919
+      gercek(1)_17: -6468810526987586513
+      gercek(1)_18: -4445073909833848120
+      gercek(1)_19: 218125549392537554
+      gercek(1)_2: 2279682798888677266
+      gercek(1)_20: -5478542726383922250
+      gercek(1)_21: 426882185772760430
+      gercek(1)_22: 7879338169826344474
+      gercek(1)_23: -4308884375148362776
+      gercek(1)_24: 5588274488471527187
+      gercek(1)_25: -5093119979903156461
+      gercek(1)_26: 3828360620109795711
+      gercek(1)_27: -3921174395305180584
+      gercek(1)_28: 2124584502705759246
+      gercek(1)_29: 1627242870634143777
+      gercek(1)_3: 4749084108966888938
+      gercek(1)_30: 2950685563426188499
+      gercek(1)_31: -1827628788602169345
+      gercek(1)_32: 2982286244503478759
+      gercek(1)_33: 5496323794888579446
+      gercek(1)_34: 6936802716319378136
+      gercek(1)_35: 2400474680865584850
+      gercek(1)_36: 4936746282805064424
+      gercek(1)_37: 2949840280187359008
+      gercek(1)_38: 3468657517664336261
+      gercek(1)_39: -3801804112505735921
+      gercek(1)_4: 526717566333461095
+      gercek(1)_40: 4851132959177074902
+      gercek(1)_41: -3973842746047939938
+      gercek(1)_42: -3177422021634303786
+      gercek(1)_43: 1939497790840277519
+      gercek(1)_44: -1209294709087985568
+      gercek(1)_45: 224495071396553542
+      gercek(1)_46: 7450929321677440729
+      gercek(1)_47: -7652229829953840455
+      gercek(1)_48: 8651187771177343693
+      gercek(1)_49: 9154857253931113980
+      gercek(1)_5: 6496315251589983625
+      gercek(1)_50: 1820252038337410701
+      gercek(1)_6: 5643013483654671924
+      gercek(1)_7: 7339031548488277477
+      gercek(1)_8: -1841290036215464938
+      gercek(1)_9: -922433908005471531
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

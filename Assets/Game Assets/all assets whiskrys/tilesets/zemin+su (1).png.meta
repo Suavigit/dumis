@@ -1,2 +1,715 @@
 fileFormatVersion: 2
 guid: af3ebb3ec3011c34992ba69294fa7202
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6793359249817293708
+    second: zemin+su (1)_0
+  - first:
+      213: 6367037234600686189
+    second: zemin+su (1)_1
+  - first:
+      213: 4955766993912827706
+    second: zemin+su (1)_2
+  - first:
+      213: -7772889854295694310
+    second: zemin+su (1)_3
+  - first:
+      213: -755247240063804955
+    second: zemin+su (1)_4
+  - first:
+      213: -3792666564120189375
+    second: zemin+su (1)_5
+  - first:
+      213: -2688842254474547189
+    second: zemin+su (1)_6
+  - first:
+      213: 7227758961599371844
+    second: zemin+su (1)_7
+  - first:
+      213: -5921124090082940301
+    second: zemin+su (1)_8
+  - first:
+      213: 6057200633997198204
+    second: zemin+su (1)_9
+  - first:
+      213: 2697826904568840273
+    second: zemin+su (1)_10
+  - first:
+      213: -5893373750252820051
+    second: zemin+su (1)_11
+  - first:
+      213: -7930273343076328839
+    second: zemin+su (1)_12
+  - first:
+      213: -1886534862232188044
+    second: zemin+su (1)_13
+  - first:
+      213: 5010069754309075429
+    second: zemin+su (1)_14
+  - first:
+      213: 5260491447254061907
+    second: zemin+su (1)_15
+  - first:
+      213: 459883564788671816
+    second: zemin+su (1)_16
+  - first:
+      213: -2231703042564267661
+    second: zemin+su (1)_17
+  - first:
+      213: 3144968981353737218
+    second: zemin+su (1)_18
+  - first:
+      213: -6230229478729696870
+    second: zemin+su (1)_19
+  - first:
+      213: 1410670518792407071
+    second: zemin+su (1)_20
+  - first:
+      213: 4147273068378828408
+    second: zemin+su (1)_21
+  - first:
+      213: 152154331072785961
+    second: zemin+su (1)_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zemin+su (1)_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ca60b41c329b1a0800000000000000
+      internalID: -6793359249817293708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d623f0081a24c5850800000000000000
+      internalID: 6367037234600686189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f87cdf2db66c440800000000000000
+      internalID: 4955766993912827706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_3
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14a77c2cd5212490800000000000000
+      internalID: -7772889854295694310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_4
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9176af2a2d485f0800000000000000
+      internalID: -755247240063804955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 237
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1466d16baddbd5bc0800000000000000
+      internalID: -3792666564120189375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_6
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 239
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00fbf437305faad0800000000000000
+      internalID: -2688842254474547189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 223
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ad6443b782e4460800000000000000
+      internalID: 7227758961599371844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_8
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 223
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a2993f201f3dda0800000000000000
+      internalID: -5921124090082940301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 187
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c738caa52ef7f0450800000000000000
+      internalID: 6057200633997198204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 187
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1504158a64b907520800000000000000
+      internalID: 2697826904568840273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_11
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 187
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9a19f6cc7863ea0800000000000000
+      internalID: -5893373750252820051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_12
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 187
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a9f2e296202f190800000000000000
+      internalID: -7930273343076328839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_13
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 187
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b8240c98ea1d5e0800000000000000
+      internalID: -1886534862232188044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_14
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 203
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e16585a5e7578540800000000000000
+      internalID: 5010069754309075429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 203
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3531f899915010940800000000000000
+      internalID: 5260491447254061907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_16
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 185
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845e4456aa5d16600800000000000000
+      internalID: 459883564788671816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_17
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 191
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3716cc728e56701e0800000000000000
+      internalID: -2231703042564267661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 153
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c263330ac25ab20800000000000000
+      internalID: 3144968981353737218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_19
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 153
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99362b5c47c989a0800000000000000
+      internalID: -6230229478729696870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_20
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 153
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18ccbfdc55b39310800000000000000
+      internalID: 1410670518792407071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_21
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 135
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ea34be1e21e8930800000000000000
+      internalID: 4147273068378828408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zemin+su (1)_22
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 73
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e61a6de8f8c1200800000000000000
+      internalID: 152154331072785961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zemin+su (1)_0: -6793359249817293708
+      zemin+su (1)_1: 6367037234600686189
+      zemin+su (1)_10: 2697826904568840273
+      zemin+su (1)_11: -5893373750252820051
+      zemin+su (1)_12: -7930273343076328839
+      zemin+su (1)_13: -1886534862232188044
+      zemin+su (1)_14: 5010069754309075429
+      zemin+su (1)_15: 5260491447254061907
+      zemin+su (1)_16: 459883564788671816
+      zemin+su (1)_17: -2231703042564267661
+      zemin+su (1)_18: 3144968981353737218
+      zemin+su (1)_19: -6230229478729696870
+      zemin+su (1)_2: 4955766993912827706
+      zemin+su (1)_20: 1410670518792407071
+      zemin+su (1)_21: 4147273068378828408
+      zemin+su (1)_22: 152154331072785961
+      zemin+su (1)_3: -7772889854295694310
+      zemin+su (1)_4: -755247240063804955
+      zemin+su (1)_5: -3792666564120189375
+      zemin+su (1)_6: -2688842254474547189
+      zemin+su (1)_7: 7227758961599371844
+      zemin+su (1)_8: -5921124090082940301
+      zemin+su (1)_9: 6057200633997198204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
